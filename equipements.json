@@ -1,0 +1,29 @@
+{
+    "cape": {
+        "type": "cape",
+        "nom": "cape de fou furieux",
+        "rarete": "classic",
+        "force": 10,
+        "agi": 10,
+        "intel": 4,
+        "vita": 8
+    },
+    "coiffe": {
+        "type": "coiffe",
+        "nom": "coiffe de fou furieux",
+        "rarete": "rare",
+        "force": 6,
+        "agi": 6,
+        "intel": 4,
+        "vita": 8
+    },
+    "anneau": {
+        "type": "anneau",
+        "nom": "anneau de fou furieux",
+        "rarete": "epique",
+        "force": 4,
+        "agi": 4,
+        "intel": 2,
+        "vita": 8
+    }
+}
